@@ -1,0 +1,693 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1140px;
+    padding: 0 10px;
+    margin: 0 auto;
+}
+
+/* HEADER SECTION */
+
+.header-section {
+    background: #003f2e;
+    padding: 18px 0;
+}
+
+.header-section .main-column {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-section h2 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.header-section a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 15px;
+}
+
+
+
+/* HEADER SECTION */
+
+.header-section {
+    background: #004735;
+    padding: 30px 0;
+}
+
+.main-column {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Website Title */
+
+.left-column h2 {
+    color: #fff;
+    font-size: 22px;
+    margin: 0;
+}
+
+/* Navigation Menu */
+
+.right-column ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.right-column ul li {
+    list-style: none;
+}
+
+.right-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.right-column ul li a:hover {
+    color: #00a878;
+}
+
+
+/* HOMEPAGE INTRODUCTION */
+
+.home-section {
+    padding: 60px 0;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.home-section h1 {
+    color: #006a4e;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.home-section p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #444;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+
+    background:
+        linear-gradient(#10271dcc, #10271dcc),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/BangladeshLiberationWarMontage.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content p:first-child {
+    color: #e4b98c;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: #e4b98c;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.btn {
+    display: inline-block;
+    background: #b52d2d;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    text-decoration: none;
+    margin-top: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #862020;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 45px 0;
+}
+
+.about-section h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #173a69;
+    margin-bottom: 35px;
+}
+
+.about-section .main-column {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* LEFT SIDE IMAGES */
+
+.about-section .left-column {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.about-section .image-box {
+    width: 50%;
+}
+
+.about-section .image-box img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    display: block;
+}
+
+/* RIGHT SIDE CONTENT */
+
+.about-section .right-column {
+    width: 50%;
+}
+
+.about-section .right-column h2 {
+    color: #173a69;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-section .right-column p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* FEATURED SECTION */
+
+.featured-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.featured-section h2 {
+    color: #006a4e;
+    font-size: 26px;
+    margin-bottom: 35px;
+}
+
+.featured-section .main-column {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.featured-section .box {
+    width: 33.33%;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding-bottom: 25px;
+}
+
+.featured-section .box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.featured-section .box h3 {
+    color: #006a4e;
+    margin: 20px 10px 10px;
+}
+
+.featured-section .box p {
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 15px;
+    margin-bottom: 20px;
+}
+
+.featured-section .box a {
+    background: #006a4e;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 13px;
+}
+
+
+
+/* DOCUMENTS INTRODUCTION */
+
+.documents-section {
+    background: #f5f5f5;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.documents-section h1 {
+    color: #006a4e;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.documents-section p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* DOCUMENT CATALOG */
+
+.catalog-section {
+    padding: 40px 0;
+}
+
+.catalog-section h2 {
+    color: #006a4e;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+ .contact-line {
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #006a4e;
+    margin: 0 auto 45px;
+}
+
+.catalog-section .main-column {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.document-box {
+    width: 33.33%;
+    padding: 20px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+}
+
+.document-box h3 {
+    color: #006a4e;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.document-box p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+
+
+
+/* =========================================
+   GALLERY SECTION
+========================================= */
+
+.Gallery-section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+    text-align: center;
+}
+
+
+/* Gallery Heading */
+
+.Gallery-section h2 {
+    text-align: center;
+    padding-top: 0;
+    margin-bottom: 15px;
+}
+
+
+/* Gallery Line */
+
+.Gallery-section .gallery-line {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+}
+
+
+/* Gallery Grid */
+
+.Gallery-section .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* Gallery Columns */
+
+.Gallery-section .gallery .flex-column {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+
+/* Image Link */
+
+.Gallery-section .flex-column > a:first-child {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+
+/* Gallery Images */
+
+.Gallery-section .gallery .flex-column img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    transition: transform 0.4s ease;
+    cursor: zoom-in;
+}
+
+
+/* Image Zoom */
+
+.Gallery-section .flex-column:hover img {
+    transform: scale(1.15);
+}
+
+
+/* Download Button */
+
+.Gallery-section .caption {
+    position: static;
+    transform: none;
+    opacity: 1;
+    text-align: center;
+    padding: 12px 0;
+}
+
+.Gallery-section .caption a {
+    font-size: 13px;
+    text-decoration: none;
+    border: 2px solid #173a69;
+    background: #173a69;
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 9px 18px;
+    display: inline-block;
+    margin: 0;
+}
+
+.Gallery-section .caption a:hover {
+    background: #006a4e;
+    border-color: #006a4e;
+}
+
+
+/* Photo Gallery Heading */
+
+.Photo-Gallery h1 {
+    text-align: center;
+    padding-top: 0;
+    margin-bottom: 15px;
+}
+
+.Photo-Gallery .contact-line {
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #006a4e;
+    margin: 0 auto 45px;
+}
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.Contact-section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+/* Contact Heading */
+
+.Contact-section h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Contact Line */
+
+.Contact-section .contact-line {
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #006a4e;
+    margin: 0 auto 45px;
+}
+
+/* Main Container */
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Contact Form */
+
+.contact-form {
+    width: 65%;
+    padding: 30px;
+    border: 1px solid #ddd;
+}
+
+.contact-form h2,
+.contact-info h2 {
+    color: #173a69;
+    margin-bottom: 15px;
+}
+
+.contact-form p,
+.contact-info > p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+
+.contact-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Form Inputs */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Submit Button */
+
+.contact-form button {
+    background: #173a69;
+    color: #fff;
+    border: 2px solid #173a69;
+    padding: 12px 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #006a4e;
+    border-color: #006a4e;
+}
+
+/* Contact Information */
+
+.contact-info {
+    width: 35%;
+    padding: 30px;
+    background: #f4f6f8;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.contact-item i {
+    color: #006a4e;
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.contact-item h3 {
+    color: #173a69;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+/* =========================================
+   FOOTER SECTION
+========================================= */
+
+.footer-section {
+    background: #013220;
+    color: #fff;
+    padding-top: 60px;
+    padding-bottom: 20px;
+}
+
+/* Footer Container */
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+/* Footer Columns */
+
+.footer-column {
+    width: 33.33%;
+}
+
+.footer-column h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+/* Quick Links */
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #00a878;
+    padding-left: 5px;
+}
+
+/* Contact Icons */
+
+.footer-column i {
+    color: #00a878;
+    margin-right: 8px;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #ddd;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
